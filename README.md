@@ -1,2 +1,6 @@
 # gestao-vendas-api
-API REST para gestão de estoque e vendas de ativos digitais ( java + Spring boot )
+ 
+#  Gestão de Vendas API
+
+API REST para gestão de estoque e vendas de ativos digitais, feita com java e Spring boot.
+Projeto em desenvolvimento.
